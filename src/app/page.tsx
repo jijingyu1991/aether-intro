@@ -186,15 +186,45 @@ export default function Home() {
               <span className="text-3xl sm:text-4xl">🔧</span> Tech Stack
             </h2>
             <div className="flex flex-wrap gap-2 sm:gap-3 justify-center">
-              <span className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-4 sm:px-5 py-2 rounded-full font-bold shadow-lg border-2 border-blue-700 text-sm sm:text-base transition-all duration-200 hover:scale-110 hover:shadow-xl">Claude AI</span>
-              <span className="bg-gradient-to-r from-purple-500 to-purple-600 text-white px-4 sm:px-5 py-2 rounded-full font-bold shadow-lg border-2 border-purple-700 text-sm sm:text-base transition-all duration-200 hover:scale-110 hover:shadow-xl">Next.js</span>
-              <span className="bg-gradient-to-r from-cyan-500 to-cyan-600 text-white px-4 sm:px-5 py-2 rounded-full font-bold shadow-lg border-2 border-cyan-700 text-sm sm:text-base transition-all duration-200 hover:scale-110 hover:shadow-xl">Tailwind CSS</span>
-              <span className="bg-gradient-to-r from-green-500 to-green-600 text-white px-4 sm:px-5 py-2 rounded-full font-bold shadow-lg border-2 border-green-700 text-sm sm:text-base transition-all duration-200 hover:scale-110 hover:shadow-xl">TypeScript</span>
-              <span className="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-4 sm:px-5 py-2 rounded-full font-bold shadow-lg border-2 border-orange-700 text-sm sm:text-base transition-all duration-200 hover:scale-110 hover:shadow-xl">React</span>
+              <motion.span
+                className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-4 sm:px-5 py-2 rounded-full font-bold shadow-lg border-2 border-blue-700 text-sm sm:text-base cursor-pointer"
+                whileHover={{ scale: 1.1, boxShadow: '0 10px 30px rgba(59,130,246,0.5)' }}
+                whileTap={{ scale: 0.95 }}
+              >
+                Claude AI
+              </motion.span>
+              <motion.span
+                className="bg-gradient-to-r from-purple-500 to-purple-600 text-white px-4 sm:px-5 py-2 rounded-full font-bold shadow-lg border-2 border-purple-700 text-sm sm:text-base cursor-pointer"
+                whileHover={{ scale: 1.1, boxShadow: '0 10px 30px rgba(168,85,247,0.5)' }}
+                whileTap={{ scale: 0.95 }}
+              >
+                Next.js
+              </motion.span>
+              <motion.span
+                className="bg-gradient-to-r from-cyan-500 to-cyan-600 text-white px-4 sm:px-5 py-2 rounded-full font-bold shadow-lg border-2 border-cyan-700 text-sm sm:text-base cursor-pointer"
+                whileHover={{ scale: 1.1, boxShadow: '0 10px 30px rgba(6,182,212,0.5)' }}
+                whileTap={{ scale: 0.95 }}
+              >
+                Tailwind CSS
+              </motion.span>
+              <motion.span
+                className="bg-gradient-to-r from-green-500 to-green-600 text-white px-4 sm:px-5 py-2 rounded-full font-bold shadow-lg border-2 border-green-700 text-sm sm:text-base cursor-pointer"
+                whileHover={{ scale: 1.1, boxShadow: '0 10px 30px rgba(34,197,94,0.5)' }}
+                whileTap={{ scale: 0.95 }}
+              >
+                TypeScript
+              </motion.span>
+              <motion.span
+                className="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-4 sm:px-5 py-2 rounded-full font-bold shadow-lg border-2 border-orange-700 text-sm sm:text-base cursor-pointer"
+                whileHover={{ scale: 1.1, boxShadow: '0 10px 30px rgba(249,115,22,0.5)' }}
+                whileTap={{ scale: 0.95 }}
+              >
+                React
+              </motion.span>
             </div>
-          </div>
+          </motion.div>
 
-        </div>
+        </motion.div>
       </div>
     </main>
   );
