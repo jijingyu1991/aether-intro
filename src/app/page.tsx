@@ -1,8 +1,8 @@
 export default function Home() {
   return (
     <main className="min-h-screen bg-gradient-to-br from-sky-400 via-blue-300 to-indigo-400">
-      <div className="container mx-auto px-6 py-16">
-        <div className="max-w-5xl mx-auto space-y-12">
+      <div className="container mx-auto px-4 sm:px-6 py-8 sm:py-16">
+        <div className="max-w-5xl mx-auto space-y-8 sm:space-y-12">
 
           {/* Hero Section */}
           <div className="text-center space-y-6 bg-white rounded-3xl shadow-2xl p-10 border-4 border-yellow-400">
