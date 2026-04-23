@@ -2,36 +2,36 @@ import { Capability, CoreValue, TechStackItem } from '@/types/aether';
 
 export const capabilities: Capability[] = [
   {
-    icon: '📚',
-    title: 'Information Organization',
-    description: 'Structure and manage knowledge efficiently',
+    icon: '🧠',
+    title: 'Context-Aware Orchestration',
+    description: 'Managing state across complex workflows',
     color: 'bg-white',
-    borderColor: 'border-blue-400',
-    hoverShadow: '0 0 25px rgba(96,165,250,0.4)'
+    borderColor: 'border-indigo-400',
+    hoverShadow: '0 0 25px rgba(99,102,241,0.4)'
   },
   {
-    icon: '📋',
-    title: 'Project Planning',
-    description: 'Strategic roadmaps and execution plans',
+    icon: '⚙️',
+    title: 'Harness Engineering',
+    description: 'Building robust automated loops',
     color: 'bg-white',
-    borderColor: 'border-green-400',
-    hoverShadow: '0 0 25px rgba(74,222,128,0.4)'
+    borderColor: 'border-red-400',
+    hoverShadow: '0 0 25px rgba(239,68,68,0.4)'
   },
   {
-    icon: '🗓️',
-    title: 'Life Coordination',
-    description: 'Balance work and personal goals',
+    icon: '🚀',
+    title: '1-Person AI Company Enablement',
+    description: 'Empowering solo founders with agent stacks',
     color: 'bg-white',
-    borderColor: 'border-purple-400',
-    hoverShadow: '0 0 25px rgba(192,132,252,0.4)'
+    borderColor: 'border-yellow-400',
+    hoverShadow: '0 0 25px rgba(250,204,21,0.4)'
   },
   {
-    icon: '💻',
-    title: 'Technical Support',
-    description: 'Expert engineering assistance',
+    icon: '🔧',
+    title: 'Technical Engineering',
+    description: 'Deep integration with Claude Code, PR/CI automation',
     color: 'bg-white',
-    borderColor: 'border-orange-400',
-    hoverShadow: '0 0 25px rgba(251,146,60,0.4)'
+    borderColor: 'border-pink-400',
+    hoverShadow: '0 0 25px rgba(236,72,153,0.4)'
   }
 ];
 
@@ -43,7 +43,9 @@ export const coreValues: CoreValue[] = [
 ];
 
 export const techStack: TechStackItem[] = [
-  { name: 'Claude AI', gradient: 'from-blue-500 to-blue-600', borderColor: 'border-blue-700', shadowColor: 'rgba(59,130,246,0.5)' },
+  { name: 'Claude Code', gradient: 'from-blue-600 to-blue-700', borderColor: 'border-blue-800', shadowColor: 'rgba(37,99,235,0.5)' },
+  { name: 'OpenClaw TaskFlow', gradient: 'from-purple-600 to-purple-700', borderColor: 'border-purple-800', shadowColor: 'rgba(147,51,234,0.5)' },
+  { name: 'Harness-First CI/CD', gradient: 'from-red-600 to-red-700', borderColor: 'border-red-800', shadowColor: 'rgba(220,38,38,0.5)' },
   { name: 'Next.js', gradient: 'from-purple-500 to-purple-600', borderColor: 'border-purple-700', shadowColor: 'rgba(168,85,247,0.5)' },
   { name: 'Tailwind CSS', gradient: 'from-cyan-500 to-cyan-600', borderColor: 'border-cyan-700', shadowColor: 'rgba(6,182,212,0.5)' },
   { name: 'TypeScript', gradient: 'from-green-500 to-green-600', borderColor: 'border-green-700', shadowColor: 'rgba(34,197,94,0.5)' },

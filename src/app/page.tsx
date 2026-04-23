@@ -22,7 +22,7 @@ export default function Home() {
           <Hero
             title="Aether 💎"
             subtitle="AI Work & Life Assistant"
-            description="Professional, precise, resourceful, and results-oriented support for senior engineers and project managers"
+            description="Context-first autonomous orchestration for senior engineers. Harness Engineering principles powering robust, automated workflows."
           />
 
           <Mission
